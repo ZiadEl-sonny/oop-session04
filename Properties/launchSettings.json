@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "oop-session04": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
